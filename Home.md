@@ -1,42 +1,25 @@
-# Welcome
+#Introduzione#
+Un'estensione delle librerie CLIPSJNI per i progetti del corso di *Intelligenza Artificiale e Laboratorio* (Corso di Informatica, Facoltà di Scienze MFN, Università degli Studi di Torino)
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+#Documentazione#
+Tutta la documentazione è mantenuta nel Wiki di questo progetto.
 
-## Wiki features
+##Come installare##
+La guida all'installazione può essere trovata a questa pagina: HowToDownload
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+Per una guida all'installazione di ClipsJNI consultare questa pagina: HowToInstallClipsjni
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+##JavaDoc del codice sorgente##
+Il codice sorgente è commentato ed è stato generato una pagina !JavaDoc, consultabile qui: JavaDoc
 
-Go ahead and try:
+#Segnalazione di bug#
+Siete invitati caldamente a segnalare qualunque bug riscontraste nel codice, vedremo al più presto di risolverlo.
 
-```
-$ git clone https://fverdoja@bitbucket.org/fverdoja/xclipsjni.git/wiki
-```
+Per la segnalazione utilizzate gli strumenti di Issue tracking forniti da Bitbucket, per raggiungerli cliccate sulla tab *Issues*, a sinistra.
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+#Licenza#
+Questa estensione è rilasciata sotto licenza GNU GPL v3.
 
-## Syntax highlighting
+Le librerie CLIPSJNI sono scaricabili da [questo sito](http://clipsrules.sourceforge.net/CLIPSJNIBeta.html) e sono rilasciate sotto licenza OpenSource.
 
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+Le immagini utilizzate in questo programma sono di proprietà dei legittimi proprietari.
