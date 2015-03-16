@@ -1,16 +1,16 @@
 #Introduzione#
-Un'estensione delle librerie CLIPSJNI per i progetti del corso di *Intelligenza Artificiale e Laboratorio* (Corso di Informatica, Facoltà di Scienze MFN, Università degli Studi di Torino)
+Un'estensione delle librerie CLIPSJNI per i progetti del corso di *Intelligenza Artificiale e Laboratorio* (Corso di Informatica, Facoltà di Scienze MFN, Università degli Studi di Torino) sviluppata e mantenuta da [Luca Piovesan](http://www.di.unito.it/~piovesan/) e [Francesco Verdoja](http://www.di.unito.it/~verdoja/)
 
 #Documentazione#
 Tutta la documentazione è mantenuta nel Wiki di questo progetto.
 
 ##Come installare##
-La guida all'installazione può essere trovata a questa pagina: HowToDownload
+La guida all'installazione può essere trovata a questa pagina: [[Guida al download dei sorgenti]]
 
-Per una guida all'installazione di ClipsJNI consultare questa pagina: HowToInstallClipsjni
+Per una guida all'installazione di ClipsJNI consultare questa pagina: [[Come installare ClipsJNI]]
 
 ##JavaDoc del codice sorgente##
-Il codice sorgente è commentato ed è stato generato una pagina !JavaDoc, consultabile qui: JavaDoc
+Il codice sorgente è commentato ed è stato generato una pagina JavaDoc, consultabile qui: [[JavaDoc]]
 
 #Segnalazione di bug#
 Siete invitati caldamente a segnalare qualunque bug riscontraste nel codice, vedremo al più presto di risolverlo.
